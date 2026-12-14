@@ -1,0 +1,16 @@
+PASS  Tawaf, phone in pocket (gyro only): 40/40 correct; count fired +3° past the line on average, worst +38°; last round needed the Complete tap in 3
+PASS  Tawaf, phone held flat (gyro + compass): 40/40 correct; count fired +3° past the line on average, worst +38°; last round needed the Complete tap in 4
+PASS  Tawaf, roof (radius 110 m, slow): 10/10 correct; count fired -10° past the line on average, worst -46°; last round needed the Complete tap in 3
+PASS  Tawaf, close to the Kaaba (radius 12 m): 10/10 correct; count fired +5° past the line on average, worst +25°; last round needed the Complete tap in 3
+PASS  Tawaf, heavy sway and drift (±3°/min): 20/20 correct; count fired -8° past the line on average, worst -54°; last round needed the Complete tap in 1
+INFO  Tawaf, never stopping to face the Black Stone (no re-alignment): 38/40 correct; count fired +7° past the line on average, worst +62°; last round needed the Complete tap in 14  [seed 23: 6, seed 39: 6]
+PASS  Tawaf practice, circles round a table (radius 1.5 m): 20/20 correct; count fired +55° past the line on average, worst +120°; last round needed the Complete tap in 0
+PASS  Sa'i, normal: 40/40 correct
+PASS  Sa'i, short stride / slow crowd: 20/20 correct
+PASS  Sa'i, wheel of sway: 20/20 correct
+PASS  Sa'i practice, 12 m hallway: 20/20 correct
+PASS  Spinning on the spot 3 times without walking: count = 0
+PASS  Undo keeps your place in the round (count 2 → 1, progress 16% → 16%)
+PASS  Saved session restores
+
+All checks passed
